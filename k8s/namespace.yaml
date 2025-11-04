@@ -1,4 +1,0 @@
-echo "apiVersion: v1
-kind: Namespace
-metadata:
-  name: test-ns" > ArgoCD/k8s/namespace.yaml
